@@ -1,0 +1,56 @@
+{
+glyphname = I;
+kernLeft = H;
+kernRight = H;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (64,0);
+},
+{
+name = ogonek;
+pos = (114,0);
+},
+{
+name = top;
+pos = (228,775);
+},
+{
+name = topleft;
+pos = (136,775);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(170,775,l),
+(168,712,o),
+(153,637,o),
+(135,553,cs),
+(65,222,ls),
+(51,156,o),
+(34,81,o),
+(2,0,c),
+(123,0,l),
+(125,63,o),
+(140,138,o),
+(158,222,cs),
+(228,553,ls),
+(242,619,o),
+(259,694,o),
+(291,775,c)
+);
+}
+);
+width = 245;
+}
+);
+metricLeft = "=H+10";
+metricRight = "=H+10";
+note = I;
+unicode = 73;
+}

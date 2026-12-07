@@ -1,0 +1,16 @@
+{
+glyphname = dieresis;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (10,0);
+ref = dieresiscomb;
+}
+);
+width = 431;
+}
+);
+unicode = 168;
+}

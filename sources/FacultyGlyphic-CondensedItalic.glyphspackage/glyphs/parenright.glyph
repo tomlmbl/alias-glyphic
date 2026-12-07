@@ -1,0 +1,35 @@
+{
+glyphname = parenright;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(92,-43,o),
+(199,125,o),
+(249,359,c),
+(249,359,l),
+(295,577,o),
+(259,749,o),
+(226,845,c),
+(167,842,l),
+(189,775,o),
+(209,595,o),
+(159,359,cs),
+(113,141,o),
+(14,-41,o),
+(-46,-120,c),
+(29,-125,l)
+);
+}
+);
+width = 257;
+}
+);
+metricLeft = "=H-10";
+metricRight = O;
+note = parenright;
+unicode = 41;
+}

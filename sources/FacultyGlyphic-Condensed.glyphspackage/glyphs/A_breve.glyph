@@ -1,0 +1,21 @@
+{
+glyphname = Abreve;
+kernLeft = A;
+kernRight = A;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (173,225);
+ref = brevecomb;
+}
+);
+width = 643;
+}
+);
+unicode = 258;
+}

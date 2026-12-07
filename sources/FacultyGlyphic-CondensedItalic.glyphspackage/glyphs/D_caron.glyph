@@ -1,0 +1,21 @@
+{
+glyphname = Dcaron;
+kernLeft = H;
+kernRight = O;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = D;
+},
+{
+pos = (177,225);
+ref = caroncomb;
+}
+);
+width = 610;
+}
+);
+unicode = 270;
+}

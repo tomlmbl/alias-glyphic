@@ -1,0 +1,24 @@
+{
+glyphname = guilsinglright;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(61,494,l),
+(135,283,l),
+(-32,68,l),
+(-1,43,l),
+(259,268,l),
+(84,508,l)
+);
+}
+);
+width = 273;
+}
+);
+note = guilsinglright;
+unicode = 8250;
+}

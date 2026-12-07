@@ -1,2 +1,9 @@
-# Placeholder file, update the requirements by running `make update`.
--r requirements.in
+# Python 3.14 (`make venv`). Pinned: a tested set.
+# Build (make build)
+fontmake==3.12.2
+glyphsLib==6.17.2
+fonttools==4.69.1
+ufo2ft==3.11.0
+gftools==0.9.996
+# Test (make test)
+fontbakery[googlefonts]==1.1.0

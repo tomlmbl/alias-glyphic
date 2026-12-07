@@ -1,0 +1,28 @@
+{
+glyphname = caroncomb.alt;
+layers = (
+{
+anchors = (
+{
+name = _topright;
+pos = (30,785);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(37,719,l),
+(75,673,l),
+(51,590,l),
+(82,583,l),
+(148,719,l),
+(94,780,l)
+);
+}
+);
+width = 173;
+}
+);
+}

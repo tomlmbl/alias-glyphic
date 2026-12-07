@@ -1,0 +1,1527 @@
+{
+.appVersion = "3319";
+.formatVersion = 3;
+customParameters = (
+{
+name = "Use Typo Metrics";
+value = 1;
+},
+{
+name = fsType;
+value = (
+);
+},
+{
+name = panose;
+value = (
+0,
+0,
+5,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+);
+},
+{
+name = unicodeRanges;
+value = (
+0
+);
+},
+{
+name = codePageRanges;
+value = (
+"1252"
+);
+},
+{
+name = blueScale;
+value = 0.037;
+},
+{
+disabled = 1;
+name = glyphOrder;
+value = (
+.notdef,
+A,
+B,
+C,
+D,
+E,
+F,
+G,
+H,
+I,
+J,
+J_alt,
+K,
+L,
+M,
+N,
+O,
+P,
+Q,
+R,
+S,
+T,
+U,
+V,
+W,
+X,
+Y,
+Z,
+a,
+b,
+c,
+d,
+e,
+f,
+g,
+g_alt,
+h,
+i,
+j,
+k,
+l,
+m,
+n,
+o,
+p,
+q,
+r,
+r_alt,
+s,
+t,
+u,
+v,
+w,
+x,
+y,
+z,
+zero,
+one,
+two,
+three,
+four,
+five,
+six,
+seven,
+eight,
+nine,
+three_alt,
+period,
+comma,
+colon,
+semicolon,
+ellipsis,
+exclam,
+exclamdown,
+question,
+questiondown,
+periodcentered,
+bullet,
+asterisk,
+numbersign,
+slash,
+backslash,
+parenleft,
+parenright,
+braceleft,
+braceright,
+bracketleft,
+bracketright,
+hyphen,
+endash,
+emdash,
+underscore,
+quotesinglbase,
+quotedblbase,
+quotedblleft,
+quotedblright,
+quoteleft,
+quoteright,
+guillemotleft,
+guillemotright,
+guilsinglleft,
+guilsinglright,
+quotedbl,
+quotesingle,
+space,
+plus,
+asciicircum
+);
+}
+);
+date = "2024-08-08 15:00:04 +0000";
+familyName = "Alias Glyphic";
+featurePrefixes = (
+{
+automatic = 1;
+code = "languagesystem DFLT dflt;
+
+languagesystem latn dflt;
+languagesystem latn AZE;
+languagesystem latn CRT;
+languagesystem latn KAZ;
+languagesystem latn TAT;
+languagesystem latn TRK;
+languagesystem latn ROM;
+languagesystem latn MOL;
+languagesystem latn MAH;
+languagesystem latn CAT;
+languagesystem latn NLD;
+";
+name = Languagesystems;
+}
+);
+features = (
+{
+automatic = 1;
+code = "feature locl;
+feature frac;
+feature ordn;
+feature pnum;
+feature tnum;
+feature case;
+";
+tag = aalt;
+},
+{
+automatic = 1;
+code = "lookup ccmp_DFLT_1 {
+	@CombiningTopAccents = [acutecomb brevecomb caroncomb circumflexcomb commaturnedabovecomb dieresiscomb dotaccentcomb gravecomb hungarumlautcomb macroncomb ringcomb tildecomb];
+	lookupflag UseMarkFilteringSet @CombiningTopAccents;
+	sub i' @CombiningTopAccents by idotless;
+	sub j' @CombiningTopAccents by jdotless;
+} ccmp_DFLT_1;
+";
+tag = ccmp;
+},
+{
+automatic = 1;
+code = "script latn;
+language AZE;
+lookup locl_latn_0 {
+	sub i by idotaccent;
+} locl_latn_0;
+language CRT;
+lookup locl_latn_0;
+language KAZ;
+lookup locl_latn_0;
+language TAT;
+lookup locl_latn_0;
+language TRK;
+lookup locl_latn_0;
+
+script latn;
+language ROM;
+lookup locl_latn_1 {
+	sub Scedilla by Scommaaccent;
+	sub scedilla by scommaaccent;
+	sub Tcedilla by Tcommaaccent;
+	sub tcedilla by tcommaaccent;
+} locl_latn_1;
+language MOL;
+lookup locl_latn_1;
+
+script latn;
+language MAH;
+lookup locl_latn_2 {
+	sub Lcommaaccent by Lcommaaccent.loclMAH;
+	sub Ncommaaccent by Ncommaaccent.loclMAH;
+	sub lcommaaccent by lcommaaccent.loclMAH;
+	sub ncommaaccent by ncommaaccent.loclMAH;
+} locl_latn_2;
+
+script latn;
+language CAT;
+lookup locl_latn_3 {
+	sub l periodcentered' l by periodcentered.loclCAT;
+	sub L periodcentered' L by periodcentered.loclCAT.case;
+} locl_latn_3;
+
+script latn;
+language NLD;
+lookup locl_latn_4 {
+	sub iacute j' by jacute;
+	sub Iacute J' by Jacute;
+} locl_latn_4;
+";
+tag = locl;
+},
+{
+automatic = 1;
+code = "sub one slash eight by oneeighth;
+sub one slash four by onequarter;
+sub three slash eight by threeeighths;
+sub one slash two by onehalf;
+sub five slash eight by fiveeighths;
+sub three slash four by threequarters;
+sub seven slash eight by seveneighths;
+";
+tag = frac;
+},
+{
+automatic = 1;
+code = "sub [zero one two three four five six seven eight nine] [A a]' by ordfeminine;
+sub [zero one two three four five six seven eight nine] [O o]' by ordmasculine;
+";
+tag = ordn;
+},
+{
+automatic = 1;
+code = "sub zero.tf by zero;
+sub one.tf by one;
+sub two.tf by two;
+sub three.tf by three;
+sub four.tf by four;
+sub five.tf by five;
+sub six.tf by six;
+sub seven.tf by seven;
+sub eight.tf by eight;
+sub nine.tf by nine;
+";
+tag = pnum;
+},
+{
+automatic = 1;
+code = "sub zero by zero.tf;
+sub one by one.tf;
+sub two by two.tf;
+sub three by three.tf;
+sub four by four.tf;
+sub five by five.tf;
+sub six by six.tf;
+sub seven by seven.tf;
+sub eight by eight.tf;
+sub nine by nine.tf;
+";
+tag = tnum;
+},
+{
+automatic = 1;
+code = "sub periodcentered.loclCAT by periodcentered.loclCAT.case;
+";
+tag = case;
+},
+{
+code = "lookup calt_ogonek_j {
+	lookupflag IgnoreMarks;
+	sub [iogonek Iogonek eogonek Eogonek] j' by j.short;
+	sub [Iogonek Aogonek Eogonek] J' by J.short;
+	sub [parenleft bracketleft braceleft questiondown exclamdown] J' by J.short;
+	sub [questiondown exclamdown] j' by j.short;
+} calt_ogonek_j;
+";
+tag = calt;
+}
+);
+fontMaster = (
+{
+customParameters = (
+{
+name = widthClass;
+value = 3;
+},
+{
+name = typoAscender;
+value = 1037;
+},
+{
+name = typoDescender;
+value = -262;
+},
+{
+name = typoLineGap;
+value = 0;
+},
+{
+name = hheaAscender;
+value = 1037;
+},
+{
+name = hheaDescender;
+value = -262;
+},
+{
+name = hheaLineGap;
+value = 0;
+},
+{
+name = winAscent;
+value = 1010;
+},
+{
+name = winDescent;
+value = 280;
+},
+{
+name = strikeoutPosition;
+value = 330;
+},
+{
+name = strikeoutSize;
+value = 50;
+}
+);
+id = m01;
+metricValues = (
+{
+pos = 785;
+},
+{
+over = 14;
+pos = 775;
+},
+{
+over = 14;
+pos = 550;
+},
+{
+over = -14;
+},
+{
+over = -14;
+pos = -260;
+},
+{
+pos = 557;
+},
+{
+pos = 780;
+},
+{
+over = 14;
+pos = 840;
+},
+{
+over = -14;
+pos = -120;
+},
+{
+over = -14;
+pos = 615;
+},
+{
+pos = 12;
+}
+);
+name = "Condensed Italic";
+}
+);
+instances = (
+{
+instanceInterpolations = {
+m01 = 1;
+};
+isItalic = 1;
+name = Italic;
+properties = (
+{
+key = familyNames;
+values = (
+{
+language = ENG;
+value = "Alias Glyphic Condensed";
+}
+);
+},
+{
+key = styleNames;
+values = (
+{
+language = ENG;
+value = Italic;
+}
+);
+}
+);
+widthClass = 3;
+}
+);
+kerningLTR = {
+m01 = {
+"@MMK_L_A" = {
+"@MMK_R_H" = -8;
+"@MMK_R_O" = -23;
+"@MMK_R_T" = -78;
+"@MMK_R_a" = -8;
+"@MMK_R_ast" = -86;
+"@MMK_R_g" = -8;
+"@MMK_R_hyp" = -16;
+"@MMK_R_i" = -16;
+"@MMK_R_period" = -16;
+"@MMK_R_quote" = -125;
+"@MMK_R_tm" = -78;
+"@MMK_R_u" = -12;
+"@MMK_R_v" = 0;
+U = -39;
+X = -16;
+question = -31;
+};
+"@MMK_L_B" = {
+"@MMK_R_T" = -31;
+"@MMK_R_V" = -31;
+"@MMK_R_X" = -23;
+"@MMK_R_o" = -8;
+"@MMK_R_period" = -31;
+"@MMK_R_quote" = -39;
+"@MMK_R_t" = -31;
+"@MMK_R_tm" = -23;
+};
+"@MMK_L_C" = {
+"@MMK_R_v" = -8;
+};
+"@MMK_L_E" = {
+"@MMK_R_O" = -16;
+"@MMK_R_X" = -16;
+"@MMK_R_Y" = -16;
+"@MMK_R_o" = -23;
+"@MMK_R_quote" = -16;
+"@MMK_R_u" = -16;
+"@MMK_R_v" = -23;
+};
+"@MMK_L_F" = {
+"@MMK_R_O" = -8;
+"@MMK_R_n" = -47;
+"@MMK_R_o" = -47;
+"@MMK_R_period" = -117;
+"@MMK_R_quote" = -8;
+"@MMK_R_u" = -16;
+edieresis = -34;
+idieresis = 46;
+odieresis = -40;
+};
+"@MMK_L_G" = {
+"@MMK_R_A" = -8;
+"@MMK_R_quote" = -16;
+"@MMK_R_v" = -8;
+};
+"@MMK_L_H" = {
+"@MMK_R_A" = 0;
+"@MMK_R_O" = 0;
+"@MMK_R_quote" = -23;
+S = -23;
+colon = -16;
+comma = -39;
+ellipsis = -39;
+idieresis = 16;
+parenright = -23;
+period = -39;
+question = -8;
+semicolon = -16;
+};
+"@MMK_L_K" = {
+"@MMK_R_O" = -55;
+"@MMK_R_V" = -8;
+"@MMK_R_X" = -16;
+"@MMK_R_hyp" = -70;
+"@MMK_R_n" = -16;
+"@MMK_R_o" = 0;
+"@MMK_R_quote" = -31;
+"@MMK_R_v" = -70;
+Oslash = -31;
+adieresis = -23;
+odieresis = -23;
+question = -39;
+};
+"@MMK_L_L" = {
+"@MMK_R_O" = -31;
+"@MMK_R_T" = -102;
+"@MMK_R_V" = -78;
+"@MMK_R_hyp" = -55;
+"@MMK_R_quote" = -148;
+"@MMK_R_v" = -47;
+T = -102;
+U = -39;
+question = -62;
+};
+"@MMK_L_O" = {
+"@MMK_R_A" = -31;
+"@MMK_R_T" = -39;
+"@MMK_R_V" = -39;
+"@MMK_R_X" = -23;
+"@MMK_R_Y" = -55;
+"@MMK_R_Z" = -23;
+"@MMK_R_period" = -70;
+"@MMK_R_quote" = -39;
+U = -16;
+X = -31;
+bracketright = -31;
+parenright = -23;
+question = -23;
+};
+"@MMK_L_P" = {
+"@MMK_R_o" = -31;
+"@MMK_R_period" = -141;
+"@MMK_R_quote" = -8;
+};
+"@MMK_L_Q" = {
+"@MMK_R_A" = 23;
+"@MMK_R_T" = -39;
+"@MMK_R_V" = -39;
+"@MMK_R_X" = -23;
+"@MMK_R_Y" = -55;
+"@MMK_R_Z" = -23;
+"@MMK_R_period" = -8;
+"@MMK_R_quote" = -39;
+U = -16;
+X = 0;
+bracketright = -8;
+guillemetright = 16;
+guilsinglright = 16;
+parenright = -23;
+question = -23;
+sterling = 30;
+};
+"@MMK_L_R" = {
+"@MMK_R_A" = -23;
+"@MMK_R_H" = -16;
+"@MMK_R_O" = -23;
+"@MMK_R_T" = -47;
+"@MMK_R_V" = -47;
+"@MMK_R_Y" = -55;
+"@MMK_R_a" = -31;
+"@MMK_R_hyp" = -31;
+"@MMK_R_i" = -16;
+"@MMK_R_o" = -47;
+"@MMK_R_quote" = -62;
+"@MMK_R_v" = -43;
+U = -39;
+idieresis = -6;
+question = -47;
+};
+"@MMK_L_S" = {
+"@MMK_R_t" = -16;
+"@MMK_R_v" = -16;
+};
+"@MMK_L_T" = {
+"@MMK_R_a" = -78;
+"@MMK_R_i" = 0;
+"@MMK_R_o" = -94;
+"@MMK_R_period" = -133;
+"@MMK_R_s" = -86;
+"@MMK_R_u" = -55;
+"@MMK_R_v" = -102;
+adieresis = -25;
+atilde = -62;
+ccaron = -74;
+ecaron = -75;
+ecircumflex = -71;
+edieresis = -43;
+emacron = -73;
+etilde = -71;
+idieresis = 62;
+idotless = -102;
+itilde = 39;
+ocircumflex = -77;
+odieresis = -26;
+omacron = -80;
+otilde = -70;
+scaron = -47;
+udieresis = -32;
+ydieresis = -71;
+};
+"@MMK_L_V" = {
+"@MMK_R_A" = -94;
+"@MMK_R_O" = -39;
+"@MMK_R_X" = -8;
+"@MMK_R_a" = -70;
+"@MMK_R_hyp" = -62;
+"@MMK_R_n" = -62;
+"@MMK_R_o" = -55;
+"@MMK_R_period" = -109;
+"@MMK_R_quote" = -8;
+"@MMK_R_s" = -70;
+"@MMK_R_u" = -31;
+"@MMK_R_v" = -55;
+"@MMK_R_x" = -39;
+"@MMK_R_z" = -62;
+O = -47;
+adieresis = -35;
+atilde = -62;
+ccaron = -46;
+colon = -31;
+ecaron = -42;
+edieresis = -35;
+iacute = -39;
+idieresis = 54;
+idotless = -62;
+l = -8;
+odieresis = -41;
+rcaron = -16;
+scaron = -23;
+section = -62;
+};
+"@MMK_L_X" = {
+"@MMK_R_O" = -31;
+"@MMK_R_V" = -8;
+"@MMK_R_Y" = -16;
+"@MMK_R_a" = -31;
+"@MMK_R_ast" = -16;
+"@MMK_R_hyp" = -39;
+"@MMK_R_o" = -47;
+"@MMK_R_quote" = -31;
+"@MMK_R_u" = -23;
+"@MMK_R_v" = -47;
+colon = -16;
+comma = -16;
+ellipsis = -16;
+period = -16;
+question = -23;
+semicolon = -16;
+};
+"@MMK_L_Y" = {
+"@MMK_R_O" = -55;
+"@MMK_R_X" = -16;
+"@MMK_R_a" = -94;
+"@MMK_R_ast" = -8;
+"@MMK_R_g" = -109;
+"@MMK_R_h" = -23;
+"@MMK_R_hyp" = -62;
+"@MMK_R_i" = -23;
+"@MMK_R_n" = -86;
+"@MMK_R_o" = -117;
+"@MMK_R_period" = -141;
+"@MMK_R_quote" = -16;
+"@MMK_R_s" = -86;
+"@MMK_R_t" = -78;
+"@MMK_R_u" = -94;
+"@MMK_R_v" = -70;
+"@MMK_R_z" = -62;
+A = -109;
+adieresis = -55;
+ccaron = -83;
+degree = -47;
+ecaron = -75;
+edieresis = -74;
+egrave = -99;
+emacron = -101;
+etilde = -101;
+idieresis = 39;
+idotless = -86;
+igrave = 0;
+imacron = -16;
+itilde = 0;
+odieresis = -73;
+ograve = -98;
+omacron = -108;
+otilde = -102;
+p = -86;
+quotedbl = -10;
+rcaron = -23;
+scaron = -23;
+section = -73;
+udieresis = -46;
+};
+"@MMK_L_Z" = {
+"@MMK_R_O" = -23;
+"@MMK_R_a" = -16;
+"@MMK_R_ast" = -16;
+"@MMK_R_hyp" = -23;
+"@MMK_R_o" = -23;
+"@MMK_R_quote" = -16;
+"@MMK_R_v" = -39;
+colon = -16;
+comma = -16;
+ellipsis = -16;
+period = -16;
+question = -23;
+semicolon = -16;
+};
+"@MMK_L_a" = {
+"@MMK_R_ast" = -23;
+"@MMK_R_quote" = -47;
+"@MMK_R_tm" = -31;
+"@MMK_R_v" = -31;
+question = -62;
+};
+"@MMK_L_bracket" = {
+"@MMK_R_O" = -23;
+};
+"@MMK_L_c" = {
+"@MMK_R_n" = 0;
+"@MMK_R_quote" = -23;
+"@MMK_R_tm" = -16;
+question = -31;
+};
+"@MMK_L_e" = {
+"@MMK_R_ast" = -16;
+"@MMK_R_g" = -16;
+"@MMK_R_hyp" = 0;
+"@MMK_R_n" = 0;
+"@MMK_R_o" = 0;
+"@MMK_R_period" = -8;
+"@MMK_R_quote" = -47;
+"@MMK_R_tm" = -39;
+"@MMK_R_v" = -31;
+question = -39;
+space = 0;
+y = -31;
+};
+"@MMK_L_f" = {
+"@MMK_R_a" = -23;
+"@MMK_R_g" = -39;
+"@MMK_R_i" = -16;
+"@MMK_R_n" = -16;
+"@MMK_R_o" = -23;
+"@MMK_R_period" = -70;
+"@MMK_R_quote" = 0;
+adieresis = -12;
+edieresis = -16;
+icircumflex = -6;
+idieresis = 0;
+imacron = -11;
+itilde = -7;
+};
+"@MMK_L_g" = {
+"@MMK_R_a" = -8;
+"@MMK_R_g" = 0;
+"@MMK_R_period" = -8;
+j = 62;
+question = -31;
+};
+"@MMK_L_hyp" = {
+"@MMK_R_A" = -16;
+"@MMK_R_V" = -23;
+};
+"@MMK_L_k" = {
+"@MMK_R_T" = -78;
+"@MMK_R_h" = -23;
+"@MMK_R_n" = -23;
+"@MMK_R_o" = -55;
+"@MMK_R_quote" = -55;
+"@MMK_R_t" = -39;
+"@MMK_R_tm" = -55;
+"@MMK_R_v" = -43;
+oslash = -23;
+question = -78;
+};
+"@MMK_L_l" = {
+"@MMK_R_n" = 0;
+"@MMK_R_o" = 0;
+"@MMK_R_period" = -8;
+"@MMK_R_quote" = -16;
+"@MMK_R_tm" = -8;
+"@MMK_R_v" = -16;
+idieresis = 23;
+question = -23;
+trademark = 0;
+};
+"@MMK_L_n" = {
+"@MMK_R_ast" = -16;
+"@MMK_R_n" = 0;
+"@MMK_R_quote" = -47;
+"@MMK_R_tm" = -39;
+"@MMK_R_v" = -23;
+question = -70;
+y = -16;
+};
+"@MMK_L_o" = {
+"@MMK_R_ast" = -16;
+"@MMK_R_colon" = -8;
+"@MMK_R_n" = 0;
+"@MMK_R_period" = -31;
+"@MMK_R_quote" = -55;
+"@MMK_R_tm" = -55;
+"@MMK_R_v" = -31;
+"@MMK_R_x" = -23;
+question = -62;
+};
+"@MMK_L_paren" = {
+"@MMK_R_O" = -31;
+};
+"@MMK_L_period" = {
+"@MMK_R_A" = -16;
+"@MMK_R_H" = -39;
+"@MMK_R_O" = -70;
+"@MMK_R_T" = -133;
+"@MMK_R_V" = -109;
+"@MMK_R_Y" = -141;
+"@MMK_R_o" = -31;
+"@MMK_R_quote" = -47;
+"@MMK_R_v" = -94;
+Oslash = -58;
+eight = -31;
+};
+"@MMK_L_quote" = {
+"@MMK_R_A" = -125;
+"@MMK_R_H" = -23;
+"@MMK_R_O" = -31;
+"@MMK_R_S" = -16;
+"@MMK_R_V" = -8;
+"@MMK_R_X" = -31;
+"@MMK_R_Y" = -16;
+"@MMK_R_Z" = -16;
+"@MMK_R_a" = -8;
+"@MMK_R_g" = -39;
+"@MMK_R_n" = 0;
+"@MMK_R_o" = -55;
+"@MMK_R_s" = -55;
+"@MMK_R_v" = -23;
+};
+"@MMK_L_r" = {
+"@MMK_R_a" = -16;
+"@MMK_R_period" = -78;
+"@MMK_R_tm" = -23;
+"@MMK_R_v" = -16;
+question = -31;
+};
+"@MMK_L_s" = {
+"@MMK_R_period" = -16;
+"@MMK_R_quote" = -23;
+"@MMK_R_t" = 0;
+"@MMK_R_tm" = -8;
+"@MMK_R_v" = -23;
+question = -47;
+};
+"@MMK_L_t" = {
+"@MMK_R_n" = 0;
+"@MMK_R_quote" = -23;
+"@MMK_R_tm" = -31;
+"@MMK_R_v" = -8;
+question = -31;
+};
+"@MMK_L_u" = {
+"@MMK_R_period" = -8;
+"@MMK_R_quote" = -31;
+"@MMK_R_tm" = -55;
+"@MMK_R_v" = -16;
+question = -47;
+};
+"@MMK_L_v" = {
+"@MMK_R_a" = -31;
+"@MMK_R_g" = -23;
+"@MMK_R_n" = -8;
+"@MMK_R_o" = -31;
+"@MMK_R_period" = -94;
+"@MMK_R_s" = -23;
+"@MMK_R_t" = 0;
+o = -39;
+question = -23;
+};
+"@MMK_L_x" = {
+"@MMK_R_o" = -23;
+"@MMK_R_period" = -16;
+"@MMK_R_quote" = -8;
+"@MMK_R_t" = -6;
+question = -39;
+};
+"@MMK_L_z" = {
+"@MMK_R_period" = -8;
+"@MMK_R_quote" = -31;
+question = -39;
+};
+A = {
+"@MMK_R_V" = -109;
+"@MMK_R_Y" = -117;
+"@MMK_R_o" = -31;
+"@MMK_R_v" = -86;
+C = -51;
+G = -31;
+O = -31;
+S = -23;
+T = -94;
+W = -94;
+m = -16;
+oslash = -25;
+t = -16;
+};
+Aogonek = {
+"@MMK_R_X" = -9;
+J.short = 31;
+};
+B = {
+A = -31;
+Y = -62;
+};
+C = {
+A = -16;
+E = 8;
+};
+D = {
+A = -39;
+o = 0;
+y = -23;
+};
+E = {
+A = -23;
+C = -23;
+O = -16;
+T = -35;
+V = -55;
+W = -31;
+x = -31;
+zero = -20;
+};
+Eogonek = {
+ccedilla = -17;
+};
+F = {
+"@MMK_R_a" = -39;
+A = -78;
+O = -16;
+adieresis = -26;
+o = -47;
+u = -31;
+};
+H = {
+idieresis = 29;
+};
+I = {
+"@MMK_R_B" = 0;
+X = -16;
+idieresis = 28;
+};
+IJ = {
+idieresis = 29;
+};
+Iacute = {
+idieresis = 28;
+};
+Icircumflex = {
+idieresis = 28;
+};
+Idieresis = {
+idieresis = 28;
+};
+Idotaccent = {
+idieresis = 28;
+};
+Igrave = {
+idieresis = 28;
+};
+Imacron = {
+idieresis = 28;
+};
+Iogonek = {
+idieresis = 28;
+};
+Itilde = {
+idieresis = 28;
+};
+J = {
+idieresis = 29;
+};
+K = {
+E = -23;
+Y = -59;
+a = -47;
+e = -59;
+i = -39;
+o = -59;
+u = -47;
+};
+L = {
+A = -16;
+O = -55;
+Y = -117;
+o = -39;
+};
+M = {
+idieresis = 28;
+};
+N = {
+idieresis = 30;
+};
+Nacute = {
+idieresis = 30;
+};
+Ncaron = {
+idieresis = 30;
+};
+Ncommaaccent = {
+idieresis = 30;
+};
+Ntilde = {
+idieresis = 30;
+};
+O = {
+"@MMK_R_V" = -47;
+};
+Oslash = {
+"@MMK_R_V" = -32;
+};
+P = {
+"@MMK_R_period" = -144;
+A = -62;
+O = -8;
+a = -31;
+e = -39;
+o = -47;
+};
+S = {
+"@MMK_R_v" = -23;
+A = -39;
+T = 0;
+g = -16;
+p = 0;
+};
+T = {
+A = -94;
+O = -39;
+W = -16;
+Y = -16;
+adieresis = -25;
+agrave = -62;
+r = -86;
+};
+U = {
+"@MMK_R_A" = -39;
+"@MMK_R_O" = -16;
+idieresis = 35;
+};
+Uacute = {
+idieresis = 35;
+};
+Ucircumflex = {
+idieresis = 35;
+};
+Udieresis = {
+idieresis = 35;
+};
+Ugrave = {
+idieresis = 35;
+};
+Uhungarumlaut = {
+idieresis = 35;
+};
+Umacron = {
+idieresis = 35;
+};
+Uogonek = {
+idieresis = 35;
+};
+Uring = {
+idieresis = 35;
+};
+Utilde = {
+idieresis = 35;
+};
+V = {
+"@MMK_R_o" = -86;
+E = -20;
+Wacute = 0;
+ccaron = -66;
+e = -102;
+ecaron = -67;
+edieresis = -55;
+egrave = -76;
+odieresis = -54;
+};
+W = {
+"@MMK_R_A" = -102;
+"@MMK_R_o" = -78;
+S = -31;
+ccaron = -56;
+ecaron = -57;
+edieresis = -45;
+odieresis = -44;
+};
+Wacute = {
+"@MMK_R_C" = 0;
+};
+Y = {
+O = -55;
+idieresis = 39;
+};
+a = {
+"@MMK_R_v" = -31;
+g = 0;
+v = -39;
+};
+adieresis = {
+"@MMK_R_tm" = -15;
+question = -48;
+quotedbl = -34;
+quotedblright = -29;
+quoteright = -29;
+quotesingle = -29;
+};
+aogonek = {
+j = 55;
+};
+b = {
+a = 0;
+};
+bar = {
+idieresis = 30;
+};
+brokenbar = {
+idieresis = 29;
+};
+c = {
+o = -8;
+};
+ccaron = {
+"@MMK_R_tm" = -11;
+quotedbl = -10;
+};
+d = {
+e = 0;
+idieresis = 40;
+};
+dcaron = {
+"@MMK_R_h" = 23;
+"@MMK_R_n" = 23;
+"@MMK_R_quote" = -3;
+exclam = 31;
+hbar = 28;
+idieresis = 40;
+question = 49;
+quotedbl = 47;
+quotedblright = 44;
+quoteright = 44;
+quotesingle = 44;
+ydieresis = 0;
+};
+dcroat = {
+idieresis = 34;
+};
+e = {
+V = -94;
+f = 0;
+v = -23;
+x = -31;
+};
+ecaron = {
+quotedbl = -31;
+};
+ecircumflex = {
+quotedblleft = -42;
+quoteleft = -42;
+};
+edieresis = {
+"@MMK_R_ast" = -2;
+"@MMK_R_tm" = -5;
+question = -8;
+quotedbl = -16;
+quotedblright = -12;
+quoteright = -12;
+quotesingle = -12;
+};
+eight = {
+"@MMK_R_period" = -31;
+};
+eth = {
+"@MMK_R_T" = -34;
+};
+etilde = {
+"@MMK_R_tm" = -23;
+quotedbl = -29;
+quotedblright = -41;
+quoteright = -41;
+quotesingle = -41;
+};
+f = {
+e = -31;
+o = -31;
+};
+five = {
+"@MMK_R_period" = -23;
+};
+four = {
+"@MMK_R_period" = -47;
+seven = 0;
+};
+g = {
+"@MMK_R_o" = -16;
+n = -8;
+o = -8;
+};
+h = {
+o = 0;
+w = -31;
+};
+i = {
+g = -8;
+v = -8;
+};
+idieresis = {
+"@MMK_R_h" = 31;
+b = 44;
+h = 43;
+hbar = 50;
+k = 43;
+kcommaaccent = 43;
+l = 66;
+lacute = 43;
+lcaron = 43;
+lcommaaccent = 43;
+thorn = 44;
+};
+iogonek = {
+"@MMK_R_g" = 23;
+p = 16;
+thorn = 16;
+};
+k = {
+a = -47;
+e = -47;
+i = -31;
+o = -62;
+u = -31;
+};
+l = {
+idieresis = 37;
+};
+lacute = {
+idieresis = 37;
+};
+lcaron = {
+"@MMK_R_o" = -47;
+edieresis = -11;
+idieresis = 43;
+odieresis = -10;
+question = -12;
+quotedblright = -11;
+quoteright = -11;
+quotesingle = -11;
+};
+lcommaaccent = {
+idieresis = 37;
+};
+n = {
+d = 0;
+g = -12;
+quotesingle = -59;
+};
+nine = {
+"@MMK_R_period" = -70;
+};
+o = {
+V = -102;
+g = -4;
+m = 0;
+v = -39;
+};
+odieresis = {
+"@MMK_R_tm" = -18;
+question = -32;
+quotedbl = -33;
+quotedblright = -38;
+quoteright = -38;
+quotesingle = -38;
+};
+ohungarumlaut = {
+"@MMK_R_tm" = -34;
+quotedbl = -34;
+};
+oslash = {
+"@MMK_R_v" = -25;
+};
+paragraph = {
+idieresis = 30;
+};
+parenleft = {
+"@MMK_R_H" = -23;
+Icircumflex = 0;
+};
+questiondown = {
+"@MMK_R_H" = -39;
+};
+quotedbl = {
+edieresis = -36;
+odieresis = -42;
+};
+quotedblright = {
+edieresis = -32;
+odieresis = -38;
+section = -48;
+};
+quoteleft = {
+"@MMK_R_O" = -23;
+};
+quoteright = {
+"@MMK_R_o" = -78;
+edieresis = -41;
+etilde = -71;
+odieresis = -40;
+section = -48;
+};
+quotesingle = {
+edieresis = -32;
+odieresis = -38;
+section = -48;
+};
+r = {
+c = -23;
+e = -27;
+g = -39;
+o = -31;
+};
+radical = {
+"@MMK_R_o" = 0;
+};
+seven = {
+"@MMK_R_period" = -109;
+};
+sheqel = {
+idieresis = 29;
+};
+six = {
+"@MMK_R_period" = -23;
+};
+slash = {
+"@MMK_R_H" = 0;
+slash = -141;
+};
+space = {
+"@MMK_R_H" = 0;
+"@MMK_R_S" = 0;
+"@MMK_R_Y" = 0;
+};
+t = {
+"@MMK_R_i" = -16;
+a = 0;
+c = -23;
+e = -27;
+o = -31;
+t = -16;
+};
+tcaron = {
+"@MMK_R_tm" = -25;
+};
+udieresis = {
+"@MMK_R_tm" = -38;
+};
+uogonek = {
+j = 55;
+};
+v = {
+"@MMK_R_n" = -16;
+a = -23;
+};
+w = {
+i = -8;
+};
+won = {
+idieresis = 33;
+};
+y = {
+i = -23;
+};
+yen = {
+idieresis = 39;
+quotedbl = -17;
+};
+zero = {
+four = -31;
+};
+};
+};
+metrics = (
+{
+type = ascender;
+},
+{
+type = "cap height";
+},
+{
+type = "x-height";
+},
+{
+type = baseline;
+},
+{
+type = descender;
+},
+{
+name = "Ascender point";
+},
+{
+name = "Ascender point 2";
+},
+{
+name = Punctuation;
+},
+{
+},
+{
+name = Diacritics;
+},
+{
+type = "italic angle";
+}
+);
+properties = (
+{
+key = copyrights;
+values = (
+{
+language = ENG;
+value = "Copyright 2024 The Faculty Glyphic Project Authors (https://github.com/DylanYoungKoto/FacultyGlyphic). Copyright 2026 Tom Le Masson Banning Lover (https://tlmbl.fr)";
+}
+);
+},
+{
+key = designers;
+values = (
+{
+language = ENG;
+value = "Koto Studio, Dylan Young, Tom Le Masson Banning Lover";
+}
+);
+},
+{
+key = designerURL;
+value = "https://tlmbl.fr";
+},
+{
+key = familyNames;
+values = (
+{
+language = ENG;
+value = "Alias Glyphic";
+}
+);
+},
+{
+key = licenses;
+values = (
+{
+language = dflt;
+value = "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org";
+}
+);
+},
+{
+key = licenseURL;
+value = "https://openfontlicense.org";
+},
+{
+key = manufacturers;
+values = (
+{
+language = ENG;
+value = "Tom Le Masson Banning Lover";
+}
+);
+},
+{
+key = manufacturerURL;
+value = "https://tlmbl.fr";
+}
+);
+unitsPerEm = 1000;
+userData = {
+GSDimensionPlugin.Dimensions = {
+m01 = {
+HH = "80";
+HV = "92";
+OH = "80";
+OV = "98";
+nV = "88";
+nd = "75";
+oH = "80";
+oV = "90";
+};
+};
+};
+versionMajor = 1;
+versionMinor = 100;
+}

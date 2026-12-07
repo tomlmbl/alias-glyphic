@@ -1,0 +1,21 @@
+{
+glyphname = Sacute;
+kernLeft = S;
+kernRight = S;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = S;
+},
+{
+pos = (137,225);
+ref = acutecomb;
+}
+);
+width = 468;
+}
+);
+unicode = 346;
+}

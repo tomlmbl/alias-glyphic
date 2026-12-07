@@ -1,0 +1,21 @@
+{
+glyphname = Omacron;
+kernLeft = O;
+kernRight = O;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = O;
+},
+{
+pos = (237,225);
+ref = macroncomb;
+}
+);
+width = 683;
+}
+);
+unicode = 332;
+}

@@ -1,0 +1,65 @@
+{
+glyphname = D;
+kernLeft = H;
+kernRight = O;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (309,0);
+},
+{
+name = center;
+pos = (162,388);
+},
+{
+name = top;
+pos = (309,775);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(55,775,l),
+(68,703,o),
+(69,628,o),
+(69,553,cs),
+(69,222,ls),
+(69,147,o),
+(68,72,o),
+(55,0,c),
+(267,0,ls),
+(484,0,o),
+(583,215,o),
+(583,388,cs),
+(583,561,o),
+(484,775,o),
+(267,775,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(161,695,l),
+(244,695,ls),
+(435,695,o),
+(485,521,o),
+(485,388,cs),
+(485,255,o),
+(435,80,o),
+(244,80,cs),
+(161,80,l)
+);
+}
+);
+width = 610;
+}
+);
+metricLeft = "=H";
+metricRight = O;
+note = D;
+unicode = 68;
+}

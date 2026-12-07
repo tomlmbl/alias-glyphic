@@ -1,0 +1,21 @@
+{
+glyphname = Amacron;
+kernLeft = A;
+kernRight = A;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (169,225);
+ref = macroncomb;
+}
+);
+width = 643;
+}
+);
+unicode = 256;
+}

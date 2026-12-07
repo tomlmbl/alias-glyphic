@@ -1,0 +1,33 @@
+{
+glyphname = quotedbl;
+kernLeft = quote;
+kernRight = quote;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(16,775,l),
+(62,534,l),
+(118,534,l),
+(108,775,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(131,775,l),
+(177,534,l),
+(233,534,l),
+(223,775,l)
+);
+}
+);
+width = 264;
+}
+);
+note = quotedbl;
+unicode = 34;
+}

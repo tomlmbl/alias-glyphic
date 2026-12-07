@@ -1,0 +1,32 @@
+{
+glyphname = period;
+kernLeft = period;
+kernRight = period;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(135,-14,o),
+(164,15,o),
+(164,51,cs),
+(164,87,o),
+(135,116,o),
+(99,116,cs),
+(63,116,o),
+(34,87,o),
+(34,51,cs),
+(34,15,o),
+(63,-14,o),
+(99,-14,cs)
+);
+}
+);
+width = 198;
+}
+);
+note = period;
+unicode = 46;
+}

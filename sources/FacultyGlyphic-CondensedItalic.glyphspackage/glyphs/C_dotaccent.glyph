@@ -1,0 +1,21 @@
+{
+glyphname = Cdotaccent;
+kernLeft = O;
+kernRight = C;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = C;
+},
+{
+pos = (280,225);
+ref = dotaccentcomb;
+}
+);
+width = 597;
+}
+);
+unicode = 266;
+}

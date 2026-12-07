@@ -1,0 +1,24 @@
+{
+glyphname = asciicircum;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(172,683,l),
+(232,496,l),
+(318,496,l),
+(212,775,l),
+(129,775,l),
+(24,496,l),
+(110,496,l)
+);
+}
+);
+width = 342;
+}
+);
+unicode = 94;
+}

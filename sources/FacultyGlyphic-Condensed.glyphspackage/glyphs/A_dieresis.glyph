@@ -1,0 +1,21 @@
+{
+glyphname = Adieresis;
+kernLeft = A;
+kernRight = A;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (116,225);
+ref = dieresiscomb;
+}
+);
+width = 643;
+}
+);
+unicode = 196;
+}

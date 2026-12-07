@@ -1,4 +1,6 @@
-    sources:
-      - FacultyGlyphic .glyphspackage
-    familyName: "Faculty Glyphic"
-    cleanUp: true
+sources:
+  - FacultyGlyphic.glyphspackage
+  - FacultyGlyphic-Condensed.glyphspackage
+  - FacultyGlyphic-CondensedItalic.glyphspackage
+familyName: "Alias Glyphic"
+cleanUp: true

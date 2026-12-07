@@ -1,0 +1,21 @@
+{
+glyphname = oacute;
+kernLeft = o;
+kernRight = o;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (128,0);
+ref = acutecomb;
+}
+);
+width = 448;
+}
+);
+unicode = 243;
+}

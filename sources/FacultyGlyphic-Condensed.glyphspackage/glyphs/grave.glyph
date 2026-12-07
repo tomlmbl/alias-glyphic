@@ -1,0 +1,21 @@
+{
+glyphname = grave;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(213,615,l),
+(161,775,l),
+(51,775,l),
+(145,615,l)
+);
+}
+);
+width = 239;
+}
+);
+unicode = 96;
+}

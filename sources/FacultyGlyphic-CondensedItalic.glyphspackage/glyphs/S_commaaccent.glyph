@@ -1,0 +1,21 @@
+{
+glyphname = Scommaaccent;
+kernLeft = S;
+kernRight = S;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = S;
+},
+{
+pos = (227,0);
+ref = commaaccentcomb;
+}
+);
+width = 468;
+}
+);
+unicode = 536;
+}

@@ -1,0 +1,24 @@
+{
+glyphname = less;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(426,561,l),
+(23,325,l),
+(23,235,l),
+(425,-5,l),
+(425,89,l),
+(116,279,l),
+(426,468,l)
+);
+}
+);
+width = 457;
+}
+);
+unicode = 60;
+}

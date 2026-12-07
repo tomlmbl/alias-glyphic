@@ -1,0 +1,21 @@
+{
+glyphname = Utilde;
+kernLeft = H;
+kernRight = H;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = U;
+},
+{
+pos = (107,225);
+ref = tildecomb;
+}
+);
+width = 579;
+}
+);
+unicode = 360;
+}

@@ -1,0 +1,31 @@
+{
+glyphname = macroncomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (211,550);
+},
+{
+name = top;
+pos = (95,0);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(123,674,l),
+(353,674,l),
+(367,739,l),
+(137,739,l)
+);
+}
+);
+width = 306;
+}
+);
+unicode = 772;
+}

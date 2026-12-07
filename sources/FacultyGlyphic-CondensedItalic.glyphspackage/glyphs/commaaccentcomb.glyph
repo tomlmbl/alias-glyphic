@@ -1,0 +1,33 @@
+{
+glyphname = commaaccentcomb;
+layers = (
+{
+anchors = (
+{
+name = _bottom;
+pos = (-51,0);
+},
+{
+name = bottom;
+pos = (-51,0);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(-131,-105,l),
+(-103,-150,l),
+(-148,-238,l),
+(-111,-247,l),
+(-22,-120,l),
+(-68,-50,l)
+);
+}
+);
+width = 248;
+}
+);
+unicode = 806;
+}

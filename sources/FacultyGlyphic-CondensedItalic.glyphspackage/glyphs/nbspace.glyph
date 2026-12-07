@@ -1,0 +1,10 @@
+{
+glyphname = nbspace;
+layers = (
+{
+layerId = m01;
+width = 187;
+}
+);
+unicode = 160;
+}

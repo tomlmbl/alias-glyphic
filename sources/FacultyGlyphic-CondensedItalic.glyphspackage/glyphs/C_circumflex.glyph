@@ -1,0 +1,19 @@
+{
+glyphname = Ccircumflex;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = C;
+},
+{
+pos = (208,225);
+ref = circumflexcomb;
+}
+);
+width = 597;
+}
+);
+unicode = 264;
+}

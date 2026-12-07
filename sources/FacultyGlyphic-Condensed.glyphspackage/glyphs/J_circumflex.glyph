@@ -1,0 +1,19 @@
+{
+glyphname = Jcircumflex;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = J;
+},
+{
+pos = (-62,225);
+ref = circumflexcomb;
+}
+);
+width = 234;
+}
+);
+unicode = 308;
+}

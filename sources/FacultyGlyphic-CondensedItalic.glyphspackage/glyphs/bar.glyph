@@ -1,0 +1,25 @@
+{
+glyphname = bar;
+kernLeft = H;
+kernRight = H;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(174,840,l),
+(-30,-120,l),
+(60,-120,l),
+(264,840,l)
+);
+}
+);
+width = 197;
+}
+);
+metricLeft = "=H";
+metricRight = H;
+unicode = 124;
+}

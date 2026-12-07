@@ -1,0 +1,40 @@
+{
+glyphname = hungarumlautcomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (205,550);
+},
+{
+name = top;
+pos = (89,0);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(309,775,l),
+(190,775,l),
+(104,615,l),
+(181,615,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(441,775,l),
+(322,775,l),
+(236,615,l),
+(313,615,l)
+);
+}
+);
+width = 373;
+}
+);
+unicode = 779;
+}

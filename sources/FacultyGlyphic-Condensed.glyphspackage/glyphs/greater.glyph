@@ -1,0 +1,24 @@
+{
+glyphname = greater;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(342,279,l),
+(32,89,l),
+(32,-5,l),
+(434,235,l),
+(434,325,l),
+(31,561,l),
+(31,468,l)
+);
+}
+);
+width = 457;
+}
+);
+unicode = 62;
+}

@@ -1,0 +1,21 @@
+{
+glyphname = Ccaron;
+kernLeft = O;
+kernRight = C;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = C;
+},
+{
+pos = (208,225);
+ref = caroncomb;
+}
+);
+width = 597;
+}
+);
+unicode = 268;
+}

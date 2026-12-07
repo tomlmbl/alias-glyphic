@@ -1,0 +1,21 @@
+{
+glyphname = Ucircumflex;
+kernLeft = H;
+kernRight = H;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = U;
+},
+{
+pos = (112,225);
+ref = circumflexcomb;
+}
+);
+width = 579;
+}
+);
+unicode = 219;
+}

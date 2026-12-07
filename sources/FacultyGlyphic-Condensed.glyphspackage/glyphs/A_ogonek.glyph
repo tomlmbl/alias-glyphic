@@ -1,0 +1,21 @@
+{
+glyphname = Aogonek;
+kernLeft = A;
+kernRight = A;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (426,0);
+ref = ogonekcomb;
+}
+);
+width = 643;
+}
+);
+unicode = 260;
+}

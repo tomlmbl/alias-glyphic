@@ -1,0 +1,30 @@
+{
+glyphname = periodcentered;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(135,303,o),
+(164,332,o),
+(164,368,cs),
+(164,404,o),
+(135,433,o),
+(99,433,cs),
+(63,433,o),
+(34,404,o),
+(34,368,cs),
+(34,332,o),
+(63,303,o),
+(99,303,cs)
+);
+}
+);
+width = 198;
+}
+);
+note = periodcentered;
+unicode = 183;
+}

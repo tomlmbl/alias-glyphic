@@ -1,0 +1,21 @@
+{
+glyphname = gmacron;
+kernLeft = g;
+kernRight = g;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = g;
+},
+{
+pos = (85,0);
+ref = macroncomb;
+}
+);
+width = 468;
+}
+);
+unicode = 7713;
+}

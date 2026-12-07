@@ -1,0 +1,39 @@
+{
+glyphname = dotaccentcomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (130,550);
+},
+{
+name = top;
+pos = (130,0);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(171,621,o),
+(204,654,o),
+(204,695,cs),
+(204,736,o),
+(171,769,o),
+(130,769,cs),
+(89,769,o),
+(56,736,o),
+(56,695,cs),
+(56,654,o),
+(89,621,o),
+(130,621,cs)
+);
+}
+);
+width = 260;
+}
+);
+unicode = 775;
+}

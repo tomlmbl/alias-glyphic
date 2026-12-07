@@ -1,0 +1,21 @@
+{
+glyphname = Saltillo;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(86,500,l),
+(149,500,l),
+(223,775,l),
+(129,775,l)
+);
+}
+);
+width = 139;
+}
+);
+unicode = 42891;
+}

@@ -1,0 +1,51 @@
+{
+glyphname = v;
+kernLeft = v;
+kernRight = v;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (245,0);
+},
+{
+name = top;
+pos = (245,550);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(366,550,l),
+(359,502,o),
+(346,453,o),
+(317,358,cs),
+(246,112,l),
+(178,358,ls),
+(149,453,o),
+(136,502,o),
+(130,550,c),
+(13,550,l),
+(38,501,o),
+(58,450,o),
+(91,350,cs),
+(203,0,l),
+(287,0,l),
+(399,350,ls),
+(432,450,o),
+(452,501,o),
+(478,550,c)
+);
+}
+);
+width = 490;
+}
+);
+metricLeft = "=V";
+metricRight = "=V";
+note = v;
+unicode = 118;
+}

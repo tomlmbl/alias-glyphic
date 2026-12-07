@@ -1,0 +1,49 @@
+{
+glyphname = idotless;
+kernLeft = i;
+kernRight = i;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (109,0);
+},
+{
+name = ogonek;
+pos = (165,0);
+},
+{
+name = top;
+pos = (109,550);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(73,147,o),
+(73,72,o),
+(59,0,c),
+(175,0,l),
+(162,72,o),
+(161,147,o),
+(161,222,cs),
+(161,505,l),
+(161,557,l),
+(44,529,l),
+(44,523,l),
+(65,478,o),
+(73,438,o),
+(73,330,cs),
+(73,222,ls)
+);
+}
+);
+width = 215;
+}
+);
+metricRight = l;
+unicode = 305;
+}

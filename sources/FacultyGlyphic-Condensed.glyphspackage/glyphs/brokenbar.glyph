@@ -1,0 +1,32 @@
+{
+glyphname = brokenbar;
+kernLeft = H;
+kernRight = H;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(135,454,l),
+(135,840,l),
+(47,840,l),
+(47,454,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(135,-120,l),
+(135,266,l),
+(47,266,l),
+(47,-120,l)
+);
+}
+);
+width = 182;
+}
+);
+unicode = 166;
+}

@@ -1,0 +1,35 @@
+{
+glyphname = guillemetright;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(237,494,l),
+(311,283,l),
+(144,68,l),
+(175,43,l),
+(435,268,l),
+(260,508,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(61,494,l),
+(135,283,l),
+(-32,68,l),
+(-1,43,l),
+(259,268,l),
+(84,508,l)
+);
+}
+);
+width = 449;
+}
+);
+note = guillemotright;
+unicode = 187;
+}

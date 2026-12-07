@@ -1,0 +1,21 @@
+{
+glyphname = Zdotaccent;
+kernLeft = Z;
+kernRight = Z;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = Z;
+},
+{
+pos = (176,225);
+ref = dotaccentcomb;
+}
+);
+width = 569;
+}
+);
+unicode = 379;
+}
